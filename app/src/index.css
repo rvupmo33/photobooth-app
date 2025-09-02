@@ -1,0 +1,298 @@
+@import url("https://fonts.googleapis.com/css2?family=Ephesis&family=Karla:ital,wght@0,200..800;1,200..800&family=Zain:ital,wght@0,200;0,300;0,400;0,700;0,800;0,900;1,300;1,400&display=swap");
+
+:root {
+  --charcoal: #2f2f2f;
+  --softBeige: #f2e8da;
+  --red1: #6d2932;
+  --red2: #561c24;
+  --lightShadow: rgba(0, 0, 0, 0.1);
+}
+
+/* Reset */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: "Karla", sans-serif;
+  text-decoration: none;
+  color: var(--charcoal);
+}
+
+/* Body */
+body {
+  background: linear-gradient(135deg, #fdf6f0, #f8d7da, #ecb7b7);
+  min-height: 100vh;
+  overflow-x: hidden;
+  position: relative;
+}
+
+/* Navbar */
+.navbar {
+  width: 90%;
+  max-width: 1200px;
+  background: rgba(255, 255, 255, 0.95);
+  backdrop-filter: blur(10px);
+  padding: 10px 40px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-radius: 20px;
+  box-shadow: 0 15px 25px var(--lightShadow);
+  margin: 40px auto 0 auto;
+  border: 1px solid rgba(109, 41, 50, 0.1);
+  position: relative;
+  z-index: 10;
+}
+
+@keyframes slideDown {
+  from {
+    transform: translateY(-100px);
+    opacity: 0;
+  }
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+
+.logo {
+  font-family: "Ephesis", cursive;
+  font-size: 28px;
+  color: var(--red1);
+  cursor: default;
+}
+
+.nav-links {
+  display: flex;
+  gap: 40px;
+  list-style: none;
+  justify-content: center;
+  flex-grow: 1;
+}
+
+.nav-links li {
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.nav-links li:hover {
+  color: var(--red1);
+  transform: scale(1.1);
+}
+
+.nav-extra a {
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.nav-extra a:hover {
+  color: var(--red1);
+  transform: scale(1.1);
+}
+
+/* Container */
+.container-1 {
+  width: 90%;
+  max-width: 1100px;
+  margin: 50px auto 50px auto;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+  position: relative;
+  z-index: 2;
+}
+
+/* Floating Red Circle */
+.blackCircle {
+  position: absolute;
+  top: 120px;
+  width: 450px;
+  height: 350px;
+  background: var(--red1);
+  border-radius: 50%;
+  filter: blur(150px);
+  opacity: 0.4;
+  z-index: -1;
+  animation: float 15s ease-in-out infinite;
+}
+
+@keyframes float {
+  0%,
+  100% {
+    transform: translateY(0) scale(1);
+  }
+  50% {
+    transform: translateY(-30px) scale(1.1);
+  }
+}
+
+/* Titles */
+.title {
+  cursor: default;
+  font-size: 65px;
+  font-family: "Ephesis", cursive;
+  color: var(--red1);
+  text-align: center;
+  margin-bottom: 10px;
+  text-shadow: 2px 2px 8px rgba(109, 41, 50, 0.3);
+  animation: fadeInUp 0.8s ease-out 0.4s both;
+}
+
+.subtitle {
+  font-size: 28px;
+  font-family: "Zain", sans-serif;
+  font-weight: 600;
+  color: var(--charcoal);
+  margin-bottom: 40px;
+  cursor: default;
+  animation: fadeInUp 0.8s ease-out 0.6s both;
+}
+
+/* Hero Postage Stamp */
+.hero-stamp {
+  margin-bottom: 30px;
+  animation: fadeInUp 0.8s ease-out 0.8s both;
+}
+
+.stamp-border {
+  width: 280px;
+  height: 180px;
+  background: white;
+  border: 3px solid var(--red1);
+  position: relative;
+  box-shadow: 0 15px 35px rgba(109, 41, 50, 0.3);
+  transition: all 0.4s ease;
+  cursor: pointer;
+  border-radius: 12px;
+}
+
+.stamp-border:hover {
+  transform: rotate(3deg) scale(1.05);
+  box-shadow: 0 20px 45px rgba(109, 41, 50, 0.4);
+}
+
+.stamp-inner {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  text-align: center;
+  color: var(--red1);
+}
+
+.stamp-text {
+  display: block;
+  font-weight: bold;
+  font-size: 18px;
+  margin-top: 8px;
+  letter-spacing: 1px;
+}
+
+.stamp-date {
+  font-size: 12px;
+  font-family: monospace;
+  margin-top: 4px;
+  opacity: 0.8;
+}
+
+/* Button */
+.button {
+  border: 2px solid var(--charcoal);
+  color: var(--charcoal);
+  padding: 12px 50px;
+  font-size: 20px;
+  border-radius: 50px;
+  cursor: pointer;
+  margin: 40px 0;
+  transition: all 0.4s ease;
+  box-shadow: 0 8px 25px var(--lightShadow);
+  position: relative;
+  overflow: hidden;
+  background: white;
+}
+
+.button::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: -100%;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(90deg, var(--red1), var(--red2));
+  transition: left 0.4s ease;
+  z-index: -1;
+}
+
+.button:hover::before {
+  left: 0;
+}
+
+.button:hover {
+  color: white;
+  transform: scale(1.08) translateY(-3px);
+  box-shadow: 0 15px 35px rgba(109, 41, 50, 0.4);
+  border-color: var(--red1);
+}
+
+/* Footer */
+.footer {
+  text-align: center;
+  font-size: 16px;
+  margin-top: 80px;
+  opacity: 0.9;
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+  animation: fadeInUp 0.8s ease-out 1.2s both;
+}
+
+.heart-icon {
+  animation: pulse 2s ease-in-out infinite;
+}
+
+@keyframes pulse {
+  0%,
+  100% {
+    transform: scale(1);
+  }
+  50% {
+    transform: scale(1.1);
+  }
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .navbar {
+    flex-direction: column;
+    gap: 10px;
+    padding: 15px 20px;
+  }
+
+  .nav-links {
+    flex-wrap: wrap;
+    gap: 20px;
+  }
+
+  .container-1 {
+    margin-top: 120px;
+  }
+
+  .hero-stamp .stamp-border {
+    width: 240px;
+    height: 150px;
+  }
+
+  .title {
+    font-size: 50px;
+  }
+
+  .subtitle {
+    font-size: 22px;
+  }
+}
