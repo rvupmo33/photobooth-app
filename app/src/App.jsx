@@ -3,9 +3,9 @@ import AllCameras from "./components/AllCameras";
 import Camera from "./components/Camera";
 import { BrowserRouter as Router, Routes, Route } from "react-router-dom";
 import WelcomePage from "./pages/WelcomePage";
-import FramePage from "./pages/FramePage";
 import FeaturesPage from "./pages/FeaturesPage";
 import ContactPage from "./pages/ContactPage";
+import LayoutPage from "./pages/LayoutPage";
 
 function App() {
   return (
@@ -13,7 +13,7 @@ function App() {
       <Router>
         <Routes>
           <Route path="/" element={<WelcomePage />} />
-          <Route path="/frames" element={<FramePage />} />
+          <Route path="/layout" element={<LayoutPage />} />
           <Route path="/features" element={<FeaturesPage />} />
           <Route path="/contact" element={<ContactPage />} />
 

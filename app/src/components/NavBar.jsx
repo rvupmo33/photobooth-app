@@ -7,11 +7,11 @@ const NavBar = () => {
   return (
     <div>
       <nav className="navbar">
-        <h1 className="logo">Lovella</h1>
+        <h1 className="logo">lovella</h1>
         <ul className="nav-links">
-          <li onClick={() => navigate("/")}>Home</li>
-          <li onClick={() => navigate("/features")}>Features</li>
-          <li onClick={() => navigate("/contact")}>Contact</li>
+          <li onClick={() => navigate("/")}>home</li>
+          <li onClick={() => navigate("/features")}>features</li>
+          <li onClick={() => navigate("/contact")}>contact</li>
         </ul>
         <div className="nav-extra">
           <a
