@@ -3,7 +3,7 @@ import test from "../images/test1.png";
 
 const Card = (props) => {
   return (
-    <div className="card">
+    <div className="card" onClick={props.onClick}>
       <div>
         <img src={test} alt="" />
         <h3>Layout {props.layout}</h3>
