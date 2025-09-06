@@ -11,7 +11,7 @@ const NavBar = () => {
         <ul className="nav-links">
           <li onClick={() => navigate("/")}>home</li>
           <li onClick={() => navigate("/features")}>features</li>
-          <li onClick={() => navigate("/contact")}>contact</li>
+          {/* <li onClick={() => navigate("/contact")}>contact</li> */}
         </ul>
         <div className="nav-extra">
           <a

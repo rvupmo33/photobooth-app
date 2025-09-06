@@ -48,7 +48,9 @@ const EditPage = () => {
 
   const handleDownload = async () => {
     const strip = document.getElementById("photo-strip");
-    const canvas = await html2canvas(strip);
+    const canvas = await html2canvas(strip, {
+      backgroundColor: null,
+    });
     const link = document.createElement("a");
     link.download = "photobooth-strip.png";
     link.href = canvas.toDataURL("image/png");
@@ -63,20 +65,37 @@ const EditPage = () => {
         <p className="undertext">Pick a frame and download your strip</p>
 
         {/* Photo Strip */}
-        <div id="photo-strip" className="photo-strip">
+        <div id="photo-strip" className={`photo-strip layout-${layout}`}>
           <div className="photos">
-            {photos &&
-              photos.map((p, i) => <img key={i} src={p} alt={`snap-${i}`} />)}
+            {layout === "B" ? (
+              <>
+                <img src={photos[0]} alt="snap-1" className="photo-slot top" />
+                <img
+                  src={photos[1]}
+                  alt="snap-2"
+                  className="photo-slot bottom"
+                />
+              </>
+            ) : (
+              photos &&
+              photos.map((p, i) => <img key={i} src={p} alt={`snap-${i}`} />)
+            )}
           </div>
 
           {selectedFrame && (
-            <img src={selectedFrame} alt="frame" className="frame" />
+            <img
+              src={selectedFrame}
+              alt="frame"
+              className={`frame frame-${layout}`}
+            />
           )}
         </div>
 
         {/* Frame Picker */}
         <div className="frame-picker">
           <p className="undertext">Select a frame:</p>
+          <br />
+          <br />
           <div style={{ display: "flex", gap: "10px", flexWrap: "wrap" }}>
             {frames.map((f, i) => (
               <img
@@ -95,6 +114,9 @@ const EditPage = () => {
         </button>
       </div>
       <Footer />
+      <br />
+      <br />
+      <br />
     </div>
   );
 };

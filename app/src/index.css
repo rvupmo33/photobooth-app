@@ -361,10 +361,10 @@ body {
 }
 
 .card img {
-  width: 100%;
-  border-radius: 12px;
+  max-width: 100%;
+  max-height: 100px;
   margin-bottom: 15px;
-  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+  /* box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1); */
   transition: transform 0.3s ease;
 }
 
@@ -512,6 +512,7 @@ body {
   margin: 20px auto;
   background: transparent;
   overflow: hidden;
+  display: inline-block;
 }
 
 .photo-strip .photos {
@@ -523,18 +524,23 @@ body {
   z-index: 1;
 }
 
-.photo-strip .photos img {
+/* .photo-strip .photos img {
   height: 97%;
   object-fit: cover;
   margin-left: 210px;
-}
+} */
 
 .frame {
   position: relative;
-  width: 100%;
+  max-width: 100%;
   height: auto;
   z-index: 2;
   pointer-events: none;
+}
+
+.frame-B {
+  height: 500px;
+  width: fit-content;
 }
 
 .frame-picker {
@@ -550,5 +556,46 @@ body {
 }
 
 .frame-picker img.selected {
-  border: 3px solid red;
+  border: 3px solid var(--red1);
+}
+
+/* Default (A) */
+.photo-strip.layout-A .photos img {
+  height: 97%;
+  object-fit: cover;
+  margin-left: 210px;
+}
+
+/* Layout B custom */
+.layout-B {
+  width: 210px;
+}
+
+.photo-strip.layout-B .photos {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+}
+
+.photo-strip.layout-B .photo-slot {
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 81%;
+  height: 31%;
+  object-fit: cover;
+}
+
+.photo-strip.layout-B .photo-slot.top {
+  top: 7%;
+}
+
+.photo-strip.layout-B .photo-slot.bottom {
+  bottom: 32%;
+}
+
+.feat-cont .card {
+  cursor: default !important;
 }
