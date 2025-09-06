@@ -20,5 +20,8 @@ Lovella is a photo booth web application designed for events. It allows users to
   <img src="./assets/p2.png" alt="Features Page Screenshot" width="90%" style="border-radius: 3px;" />
 </p>
 <p align="center">
+  <img src="./assets/p4.png" alt="Photo Frames Demo" width="90%" style="border-radius: 3px;" />
+</p>
+<p align="center">
   <img src="./assets/p3.png" alt="Photo Frames Demo" width="90%" style="border-radius: 3px;" />
 </p>
