@@ -7,7 +7,7 @@ import Webcam from "react-webcam";
 const layoutConstraints = {
   A: { width: 1240, height: 1248, facingMode: "user" },
   B: { width: 1041, height: 890, facingMode: "user" },
-  C: { width: 1080, height: 1920, facingMode: "user" },
+  C: { width: 848, height: 759, facingMode: "user" },
   D: { width: 800, height: 1200, facingMode: "user" },
 };
 

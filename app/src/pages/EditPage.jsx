@@ -76,6 +76,20 @@ const EditPage = () => {
                   className="photo-slot bottom"
                 />
               </>
+            ) : layout === "C" ? (
+              <>
+                <img src={photos[0]} alt="snap-1" className="photo-slot top" />
+                <img
+                  src={photos[1]}
+                  alt="snap-2"
+                  className="photo-slot middle"
+                />
+                <img
+                  src={photos[2]}
+                  alt="snap-3"
+                  className="photo-slot bottom"
+                />
+              </>
             ) : (
               photos &&
               photos.map((p, i) => <img key={i} src={p} alt={`snap-${i}`} />)

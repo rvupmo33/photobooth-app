@@ -4,7 +4,8 @@ import NavBar from "../components/NavBar";
 import Footer from "../components/Footer";
 import Card from "../components/Card";
 import imgA1 from "/public/assets/A/A1.png";
-import imgB1 from "/public/assets/B/B1.png";
+import imgB1 from "/public/assets/B/B2.png";
+import imgC1 from "/public/assets/C/C2.png";
 
 const LayoutPage = () => {
   const navigate = useNavigate();
@@ -33,8 +34,13 @@ const LayoutPage = () => {
             image={imgB1}
             onClick={() => handleLayoutClick("B", 2)}
           />
-          {/* <Card layout="C" pose="3" onClick={() => handleLayoutClick("C", 3)} />
-          <Card layout="D" pose="4" onClick={() => handleLayoutClick("D", 4)} /> */}
+          <Card
+            layout="C"
+            pose="3"
+            image={imgC1}
+            onClick={() => handleLayoutClick("C", 3)}
+          />
+          {/* <Card layout="D" pose="4" onClick={() => handleLayoutClick("D", 4)} /> */}
         </div>
       </div>
       <Footer />

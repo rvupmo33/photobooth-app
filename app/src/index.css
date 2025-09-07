@@ -543,12 +543,19 @@ body {
   width: fit-content;
 }
 
+.frame-C {
+  height: 500px;
+  height: auto;
+  width: fit-content;
+}
+
 .frame-picker {
-  margin-top: 20px;
+  margin-top: 10px;
 }
 
 .frame-picker img {
-  width: 80px;
+  max-width: 80px;
+  max-height: 80px;
   border: 2px solid gray;
   border-radius: 6px;
   cursor: pointer;
@@ -559,7 +566,6 @@ body {
   border: 3px solid var(--red1);
 }
 
-/* Default (A) */
 .photo-strip.layout-A .photos img {
   height: 97%;
   object-fit: cover;
@@ -598,4 +604,37 @@ body {
 
 .feat-cont .card {
   cursor: default !important;
+}
+
+.layout-C {
+  width: 140px;
+}
+
+.photo-strip.layout-C .photos {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+}
+
+.photo-strip.layout-C .photo-slot {
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 65%;
+  height: 26%;
+  object-fit: cover;
+}
+
+.photo-strip.layout-C .photo-slot.top {
+  top: 9%;
+}
+
+.photo-strip.layout-C .photo-slot.middle {
+  top: 36%;
+}
+
+.photo-strip.layout-C .photo-slot.bottom {
+  bottom: 10%;
 }
